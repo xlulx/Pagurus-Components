@@ -2,10 +2,10 @@
   "components": {
     "rootfs": {
       "minAppVersionCode": 1,
-      "sha256": "2a8fb56ada9165e37efe3109237f448a444897b5ab1da912ab13bcd5e529c60d",
-      "size": 55657312,
-      "url": "https://github.com/xlulx/pagurus-components/releases/download/rootfs-2/pagurus-rootfs-2.tar.xz",
-      "version": "2"
+      "sha256": "472116e60195862661bdafd5c8ae1ebcc2d21eb173b9effd86e8ebd98926ab3b",
+      "size": 154429768,
+      "url": "https://github.com/xlulx/Pagurus-Components/releases/download/rootfs-3/pagurus-rootfs-3.tar.xz",
+      "version": "3"
     }
   },
   "schema": 1
